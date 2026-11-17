@@ -1,3 +1,5 @@
+> Part of [Agent Governance Skills](https://github.com/cengcengcai-creator/openclaw-agent-governance) - five skills that make agent rules actually hold.
+
 # deep-research-discipline
 
 An AgentSkill that describes **how to make research auditable**, not how to search harder.
