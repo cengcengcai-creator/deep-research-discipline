@@ -1,0 +1,31 @@
+{
+  "name": "deep-research-discipline",
+  "version": "1.0.0",
+  "description": "Agent-developed AgentSkill for auditable research: evidence states, blocking review, explicit degradation",
+  "keywords": [
+    "agent-skills",
+    "ai-agents",
+    "evidence",
+    "llm",
+    "prompt-engineering",
+    "research"
+  ],
+  "license": "MIT",
+  "files": [
+    "SKILL.md",
+    "README.md",
+    "MAPPING.md",
+    "references/",
+    "scripts/",
+    "examples/",
+    "benchmarks/"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/cengcengcai-creator/deep-research-discipline.git"
+  },
+  "homepage": "https://github.com/cengcengcai-creator/deep-research-discipline",
+  "bugs": {
+    "url": "https://github.com/cengcengcai-creator/deep-research-discipline/issues"
+  }
+}
